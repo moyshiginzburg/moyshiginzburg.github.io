@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Sitemap for https://moyshiginzburg.github.io/
+  Purpose: list the GitHub Pages page of every PUBLIC repository of moyshiginzburg that has
+  GitHub Pages enabled, so search engines find them. Maintained by hand: when a public
+  repository gets (or loses) a Pages site, add (or remove) its <url> entry here.
+  List them with:
+  gh api users/moyshiginzburg/repos -q '.[] | select(.private==false and .has_pages) | .name'
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://moyshiginzburg.github.io/podcast-to-drive/</loc></url>
+  <url><loc>https://moyshiginzburg.github.io/Google-Drive-Bypass-Downloader/</loc></url>
+  <url><loc>https://moyshiginzburg.github.io/speech-to-text/</loc></url>
+</urlset>

@@ -1,0 +1,7 @@
+# robots.txt for https://moyshiginzburg.github.io/
+# Purpose: let search engines crawl every GitHub Pages site under this domain
+# (the user site and each repository's project page) and point them to the sitemap.
+User-agent: *
+Allow: /
+
+Sitemap: https://moyshiginzburg.github.io/sitemap.xml
